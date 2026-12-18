@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 150" width="280" height="150" role="img">
+<title>INSTAGRAM: @italors_</title>
+<defs><radialGradient id="gl" cx="1" cy="0" r="1"><stop offset="0" stop-color="#f472b6" stop-opacity=".18"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="280" height="150" rx="12"/></clipPath>
+<linearGradient id="t" x1="0" x2="1"><stop offset="0" stop-color="#f472b6" stop-opacity="0"/><stop offset=".5" stop-color="#f472b6"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></linearGradient></defs>
+<rect x=".5" y=".5" width="279" height="149" rx="12" fill="#11131b" stroke="#23273a"/>
+<rect width="280" height="150" rx="12" fill="url(#gl)"/>
+<g clip-path="url(#c)"><rect x="-120" y="0" width="120" height="3" fill="url(#t)"><animate attributeName="x" values="-120;280;280" keyTimes="0;.6;1" dur="4s" repeatCount="indefinite"/></rect></g>
+<rect x="24" y="24" width="44" height="44" rx="10" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".55"/>
+<text x="46" y="52" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="18" font-weight="800" fill="#f472b6" text-anchor="middle" >◎</text>
+<text x="84" y="42" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11" font-weight="700" fill="#f472b6" text-anchor="start" letter-spacing="2.5">INSTAGRAM</text>
+<text x="84" y="62" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="14.5" font-weight="700" fill="#e6e7ee" text-anchor="start" >@italors_</text>
+<line x1="24" y1="96" x2="256" y2="96" stroke="#23273a"/>
+<text x="24" y="124" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="12.5"><tspan fill="#4ade80">›</tspan><tspan fill="#7d8197"> seguir</tspan></text>
+<text x="256" y="124" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="15" fill="#f472b6" font-weight="700">→<animate attributeName="x" values="256;262;256" dur="1.6s" repeatCount="indefinite"/></text>
+
+</svg>

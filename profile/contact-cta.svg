@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 92" width="880" height="92" role="img">
+<title>Aberto a estágios, projetos e boas conversas sobre robótica, foguetes e tecnologia</title>
+<rect x=".5" y=".5" width="879" height="91" rx="12" fill="#11131b" stroke="#23273a"/>
+<path d="M10 24 V10 H24 M856 10 H870 V24 M10 68 V82 H24 M856 82 H870 V68" fill="none" stroke="#23273a" stroke-width="1.5"/>
+<circle cx="40" cy="46" r="5" fill="#4ade80"><animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
+<text x="58" y="41" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="11.5" font-weight="700" fill="#4ade80" text-anchor="start" letter-spacing="2.5">DISPONÍVEL</text>
+<text x="58" y="64" font-family="'Segoe UI',Inter,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#e6e7ee" text-anchor="start" >Aberto a estágios, projetos e boas conversas sobre robótica, foguetes e tecnologia.</text>
+
+</svg>
